@@ -117,6 +117,7 @@ const SGND_DATA = {
         'OGA Comercial',
         'OGA Ejecución Fiscal',
         'OGA Familia',
+        'OGA Juicio por Jurados',
         'OGA Laboral',
         'Procuración',
         'Tribunal de Responsabilidad Penal Juvenil 1',

@@ -1,9 +1,9 @@
 /**
  * SGND - Service Worker for PWA
- * Version: 43.83
+ * Version: 43.84
  */
 
-const CACHE_NAME = 'sgnd-cache-v165';
+const CACHE_NAME = 'sgnd-cache-v166';
 const OFFLINE_URL = '/offline.html';
 
 // Assets to cache

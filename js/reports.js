@@ -39,6 +39,7 @@ const OGA_MAP = new Map([
     ['OGA Comercial', [/^OGA\s+Comercial$/i]],
     ['OGA Ejecución Fiscal', [/^OGA\s+Ejecuci[oó]n\s+Fiscal$/i]],
     ['OGA Familia', [/^OGA\s+Familia$/i]],
+    ['OGA Juicio por Jurados', [/^OGA\s+Juicio\s+por\s+Jurados$/i]],
     ['OGA Laboral', [/^OGA\s+Laboral$/i]]
 ]);
 
